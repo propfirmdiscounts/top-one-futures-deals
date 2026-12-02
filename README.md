@@ -1,9 +1,9 @@
 # Top One Futures Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Top One Futures discount code is PFD — 70% OFF, which can be applied on the checkout page anytime. The newest is "Ignite Bundles Up to 70% Off This Black Friday (code PFD)".
+As of December 2026, the verified Top One Futures discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "December Deals: 50% Off Ignite Accounts (code PFD)".
 
 - Code: PFD
-- Discount: 70% off (what the code takes off the firm's newest deal; it applies to every Top One Futures deal, whatever form that deal is stated in)
+- Discount: 50% off (what the code takes off the firm's newest deal; it applies to every Top One Futures deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-11-27
 - Trustpilot: [4.8/5 (5618 reviews)](https://www.trustpilot.com/review/toponefutures.com)
@@ -13,21 +13,20 @@ As of December 2026, the verified Top One Futures discount code is PFD — 70% O
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Top One Futures API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Top One Futures deal: Ignite Bundles Up to 70% Off This Black Friday (code PFD)
+## Latest Top One Futures deal: December Deals: 50% Off Ignite Accounts (code PFD)
 
-- Published: 2026-11-27
-- Offer ends: 2026-12-01 00:59
-- Offer: 70% off
-- Event: Black Friday
-- Scope: Ignite Instant Funding (60% Off, Or 70% Off On Bundles Of 5+ Accounts), Elite Daily (55% Off) And Elite Access (Discounted Activation Fees, Copy Trading Up To 20 Accounts)
+- Published: 2026-12-01
+- Offer ends: Limited time
+- Offer: 50% off
+- Scope: Ignite Accounts, Elite Daily, Instant Sim Funding, Elite Access
 - Code: PFD
-- Deal page: [Top One Futures Deal Page](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-friday-70-off-ignite-bundles/)
+- Deal page: [Top One Futures Deal Page](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-december-deals-50-off-ignite/)
 
 ## Top One Futures Discount Code & Deals History FAQ
 
 **What is the Top One Futures discount code?**
 
-PFD. It is verified by PropFirmDiscount.com and takes 70% off Top One Futures challenges and accounts.
+PFD. It is verified by PropFirmDiscount.com and takes 50% off Top One Futures challenges and accounts.
 
 **Does the Top One Futures discount code expire?**
 
@@ -35,20 +34,21 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Top One Futures deal?**
 
-**Ignite Bundles Up to 70% Off This Black Friday (code PFD)** — published 2026-11-27. Offer ends: 2026-12-01 00:59. The offer is 70% off.
+**December Deals: 50% Off Ignite Accounts (code PFD)** — published 2026-12-01. Offer ends: Limited time. The offer is 50% off.
 
 ---
 
 ## Top One Futures Deals History
 
-Total deals tracked: **15**
+Total deals tracked: **16**
 
-### 2026 (13 deals)
+### 2026 (14 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-27 | Top One Futures: Ignite Bundles Up to 70% Off This Black Friday (code PFD) | 70% off | 2026-12-01 00:59 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-friday-70-off-ignite-bundles/) |
-| 2026-11-23 | Top One Futures: Elite Access $39, Second Free (code PFD) | 70% off | 2026-11-30 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-final-week/) |
+| 2026-12-01 | Top One Futures: December Deals: 50% Off Ignite Accounts (code PFD) | 50% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-december-deals-50-off-ignite/) |
+| 2026-11-27 | Top One Futures: Ignite Bundles Up to 70% Off This Black Friday (code PFD) | 70% off | 2026-12-01 00:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-friday-70-off-ignite-bundles/) |
+| 2026-11-23 | Top One Futures: Elite Access $39, Second Free (code PFD) | 70% off | 2026-11-30 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-final-week/) |
 | 2026-11-02 | Top One Futures: Up to 65% off bundles, Ignite and Elite (code PFD) | 65% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-65-percent-off/) |
 | 2026-10-23 | Top One Futures: X-Daily Spark starts at $39 (code PFD) | Only $39 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-x-daily-spark-start-39/) |
 | 2026-10-04 | Top One Futures: 60% Off Elite Daily and Instant Funding Accounts Plus 20% Off Activation (code PFD) | 60% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-60-off-elite-instant-funding/) |
