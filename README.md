@@ -2,6 +2,10 @@
 
 As of December 2026, the verified Top One Futures discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "Buy 5 Ignite Accounts, Get 1 Free (code PFD)".
 
+> Futures traders can compare Top One Futures account routes here, starting with company information and trader reviews, then regular fees by account type and size. Elite Daily and Elite Access evaluations sit beside INSTANT Sim Funded, IGNITE Instant Funding and X-Zero accounts, each carrying drawdown, consistency, contract limits and payout terms, including caps and timing, so the cost of each path to funding is clear. Current deals and discount codes are listed on the separate Top One Futures deals page.
+>
+> — Top One Futures, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/toponefutures.com)
+
 - Code: PFD
 - Discount: 50% off (what the code takes off the firm's newest deal; it applies to every Top One Futures deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
