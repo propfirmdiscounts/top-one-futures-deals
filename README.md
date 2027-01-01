@@ -1,6 +1,6 @@
 # Top One Futures Discount Code, Deals History & Dataset
 
-As of January 2027, the verified Top One Futures discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Unlimited Resets From $39 (code PFD)".
+As of January 2027, the verified Top One Futures discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "Up to 50% Off Selected Accounts New Year 2027 (code PFD)".
 
 > Futures traders can compare Top One Futures account routes here, starting with company information and trader reviews, then regular fees by account type and size. Elite Daily and Elite Access evaluations sit beside INSTANT Sim Funded, IGNITE Instant Funding and X-Zero accounts, each carrying drawdown, consistency, contract limits and payout terms, including caps and timing, so the cost of each path to funding is clear. Current deals and discount codes are listed on the separate Top One Futures deals page.
 >
@@ -9,7 +9,7 @@ As of January 2027, the verified Top One Futures discount code is PFD — 50% OF
 - Code: PFD
 - Discount: 50% off (what the code takes off the firm's newest deal; it applies to every Top One Futures deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-21
+- Last deal published: 2027-01-01
 - Trustpilot: [4.8/5 (6071 reviews)](https://www.trustpilot.com/review/toponefutures.com)
 - GitHub repository: [Top One Futures Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/top-one-futures-deals)
 - Activate: [Activate Top One Futures Discount Code](https://propfirmdiscount.com/go/toponefutures)
@@ -17,15 +17,15 @@ As of January 2027, the verified Top One Futures discount code is PFD — 50% OF
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Top One Futures API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Top One Futures deal: Christmas Unlimited Resets From $39 (code PFD)
+## Latest Top One Futures deal: Up to 50% Off Selected Accounts New Year 2027 (code PFD)
 
-- Published: 2026-12-21
-- Offer ends: 2026-12-31 (ended)
-- Offer: Only $39
-- Event: Christmas
-- Scope: Elite Access Evaluation
+- Published: 2027-01-01
+- Offer ends: Limited time
+- Offer: 50% off
+- Event: New Year's Eve
+- Scope: Ignite, Elite Daily, Instant Funding, Elite Access, New Year 2027
 - Code: PFD
-- Deal page: [Top One Futures Deal Page](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-christmas-unlimited-resets-39/)
+- Deal page: [Top One Futures Deal Page](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-up-to-50-off-new-year-2027/)
 
 ## Top One Futures Discount Code & Deals History FAQ
 
@@ -39,13 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Top One Futures deal?**
 
-**Christmas Unlimited Resets From $39 (code PFD)** — published 2026-12-21. Offer ends: 2026-12-31 (ended). The offer is Only $39.
+**Up to 50% Off Selected Accounts New Year 2027 (code PFD)** — published 2027-01-01. Offer ends: Limited time. The offer is 50% off.
 
 ---
 
 ## Top One Futures Deals History
 
-Total deals tracked: **18**
+Total deals tracked: **19**
+
+### 2027 (1 deals)
+
+| Deal Date | Title | Discount | Expires | Event | Deal Link |
+|---|---|---|---|---|---|
+| 2027-01-01 | Top One Futures: Up to 50% Off Selected Accounts New Year 2027 (code PFD) | 50% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-up-to-50-off-new-year-2027/) |
 
 ### 2026 (16 deals)
 
